@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virat Kohli - The Gravity of Greatness</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="An interactive tribute and statistics dashboard dedicated to Virat Kohli. Experience the Kohli Effect, track his international career records, milestones, and achievements.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Canvas for "The Kohli Effect" Gravity Simulation -->
+    <canvas id="gravity-canvas"></canvas>
+    <!-- Top Banner: Title Header -->
+    <header class="main-header">
+        <h1 class="glow-title">Virat Kohli</h1>
+    </header>
+    <main class="dashboard-container">
+        <!-- Section 1: Hero Grid (recreating and upgrading the screenshot layout) -->
+        <section class="hero-grid">
+            
+            <!-- Left Panel -->
+            <div class="grid-panel left-panel">
+                <!-- The Kohli Effect Intro -->
+                <div class="card intro-card">
+                    <h2 class="card-title effect-title"><i class="fa-solid fa-wand-magic-sparkles icon-gold"></i> The Kohli Effect:</h2>
+                    <p class="intro-text">
+                        <strong class="highlight-gold">Gravity Over Numbers:</strong> True sporting impact cannot be captured on a spreadsheet; it is felt the moment an icon steps into the arena. The aura of King Kohli is built on a fearless mindset, peak physical discipline, and an innate ability to thrive under impossible pressure. As cricket experts and umpires note, his mere presence exerts an intense gravity that elevates his teammates and reshapes the energy of the entire stadium.
+                    </p>
+                </div>
+                <!-- Stats Table Card -->
+                <div class="card stats-table-card">
+                    <h3 class="table-header">VIRAT KOHLI INTERNATIONAL STATS</h3>
+                    <div class="table-wrapper">
+                        <table class="stats-table">
+                            <thead>
+                                <tr>
+                                    <th>Format</th>
+                                    <th>Matches</th>
+                                    <th>Runs</th>
+                                    <th>Average</th>
+                                    <th>100s</th>
+                                    <th>50s</th>
+                                    <th>Highest Score</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="row-test">
+                                    <td>Test</td>
+                                    <td>123</td>
+                                    <td>9230</td>
+                                    <td>46.85</td>
+                                    <td>30</td>
+                                    <td>31</td>
+                                    <td>254*</td>
+                                </tr>
+                                <tr class="row-odi">
+                                    <td>ODI</td>
+                                    <td>311</td>
+                                    <td>14797</td>
+                                    <td>58.72</td>
+                                    <td>54</td>
+                                    <td>77</td>
+                                    <td>183</td>
+                                </tr>
+                                <tr class="row-t20i">
+                                    <td>T20I</td>
+                                    <td>125</td>
+                                    <td>4188</td>
+                                    <td>48.70</td>
+                                    <td>1</td>
+                                    <td>38</td>
+                                    <td>122*</td>
+                                </tr>
+                                <tr class="row-total">
+                                    <td>Total</td>
+                                    <td>559</td>
+                                    <td>28215</td>
+                                    <td>53.87</td>
+                                    <td>85</td>
+                                    <td>146</td>
+                                    <td>254*</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <!-- Major Achievements Card -->
+                <div class="card achievements-card">
+                    <h2 class="card-title"><i class="fa-solid fa-trophy icon-gold"></i> Major Achievements</h2>
+                    <ul class="styled-list">
+                        <li><span class="bullet-gold"></span> 85 International Centuries</li>
+                        <li><span class="bullet-gold"></span> Most ODI Centuries (54)</li>
+                        <li><span class="bullet-gold"></span> ICC Cricketer of the Decade (2011–2020)</li>
+                        <li><span class="bullet-gold"></span> 7 Double Centuries in Test Cricket</li>
+                        <li><span class="bullet-gold"></span> Player of the Tournament - ICC T20 World Cup (2014, 2016)</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Center Panel: Portrait and Visual Focal Point -->
+            <div class="grid-panel center-panel">
+                <div class="hero-image-container">
+                    <div class="image-overlay-glow"></div>
+                    <!-- Using the stable high-quality crop from the T20 World Cup PMO Meet -->
+                    <img src="vk2.jpg" alt="Virat Kohli Portrait" class="hero-image">
+                    <div class="trophy-badge">
+                        <i class="fa-solid fa-award"></i> World Champion 2024
+                    </div>
+                    <div class="hero-quote-caption">
+                        "Chase your dreams. Dreams do come true."
+                    </div>
+                </div>
+            </div>
+            <!-- Right Panel -->
+            <div class="grid-panel right-panel">
+                <!-- Jersey Number Card -->
+                <div class="card jersey-card interactive-hover" id="jersey-card">
+                    <div class="jersey-inner">
+                        <div class="jersey-header">
+                            <i class="fa-solid fa-shirt icon-jersey"></i>
+                            <h4>Jersey Number</h4>
+                        </div>
+                        <h2 class="jersey-number">18</h2>
+                    </div>
+                </div>
+                <!-- Records Card -->
+                <div class="card records-card interactive-hover">
+                    <h2 class="card-title"><i class="fa-solid fa-medal icon-gold"></i> Key Records</h2>
+                    <ul class="styled-list">
+                        <li><span class="bullet-gold"></span> Fastest to 8,000, 9,000, 10,000, 11,000, 12,000, & 13,000 ODI runs</li>
+                        <li><span class="bullet-gold"></span> Most runs in a single IPL season (973 runs in 2016)</li>
+                        <li><span class="bullet-gold"></span> Most runs in a single edition of a World Cup (765 runs in 2023)</li>
+                        <li><span class="bullet-gold"></span> Highest average in T20 Internationals among batsmen</li>
+                    </ul>
+                </div>
+                <!-- Profile Card -->
+                <div class="card profile-card interactive-hover">
+                    <h2 class="card-title"><i class="fa-solid fa-user icon-gold"></i> Biography & Profile</h2>
+                    <div class="profile-details">
+                        <div class="profile-row">
+                            <span class="profile-label">Born:</span>
+                            <span class="profile-value">5 November 1988 (Delhi)</span>
+                        </div>
+                        <div class="profile-row">
+                            <span class="profile-label">Nickname:</span>
+                            <span class="profile-value">Cheeku, King Kohli</span>
+                        </div>
+                        <div class="profile-row">
+                            <span class="profile-label">Role:</span>
+                            <span class="profile-value">Right-handed Batsman</span>
+                        </div>
+                        <div class="profile-row">
+                            <span class="profile-label">Batting Style:</span>
+                            <span class="profile-value">Right-handed Top Order</span>
+                        </div>
+                        <div class="profile-row">
+                            <span class="profile-label">Bowling Style:</span>
+                            <span class="profile-value">Right-arm Medium</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section 2: Interactive Stats Visualizer -->
+        <section class="stats-visualizer-section">
+            <h2 class="section-title gold-gradient-text">Interactive Stats Visualizer</h2>
+            <p class="section-subtitle">Click the buttons to toggle formats and inspect detailed cricket breakdowns</p>
+            
+            <div class="stats-visualizer-card card">
+                <div class="tab-control-container">
+                    <button class="tab-btn active" data-format="test">Test Cricket</button>
+                    <button class="tab-btn" data-format="odi">ODI Cricket</button>
+                    <button class="tab-btn" data-format="t20i">T20I Cricket</button>
+                </div>
+                
+                <div class="visualizer-content">
+                    <div class="format-summary-grid">
+                        <div class="stat-indicator-box">
+                            <span class="indicator-label">Runs scored</span>
+                            <span class="indicator-val" id="vis-runs">8,848</span>
+                        </div>
+                        <div class="stat-indicator-box">
+                            <span class="indicator-label">Batting Average</span>
+                            <span class="indicator-val" id="vis-avg">49.15</span>
+                        </div>
+                        <div class="stat-indicator-box">
+                            <span class="indicator-label">Centuries (100s)</span>
+                            <span class="indicator-val" id="vis-hundreds">29</span>
+                        </div>
+                        <div class="stat-indicator-box">
+                            <span class="indicator-label">Half-Centuries (50s)</span>
+                            <span class="indicator-val" id="vis-fifties">30</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-bars-container">
+                        <div class="bar-group">
+                            <div class="bar-labels">
+                                <span>Conversion Rate (50s to 100s)</span>
+                                <span id="bar-val-conversion">49.1%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" id="bar-fill-conversion" style="width: 49.1%;"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-labels">
+                                <span>Performance vs Global Average Average (40.0 baseline)</span>
+                                <span id="bar-val-baseline">+9.15</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" id="bar-fill-baseline" style="width: 82%;"></div>
+                            </div>
+                        </div>
+                        <div class="bar-group">
+                            <div class="bar-labels">
+                                <span>Innings per Century Ratio</span>
+                                <span id="bar-val-ratio">6.5 Innings</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" id="bar-fill-ratio" style="width: 76%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section 3: Interactive Timeline -->
+        <section class="timeline-section">
+            <h2 class="section-title gold-gradient-text">The Journey of the King</h2>
+            <p class="section-subtitle">Key milestones marking his path to legendary status</p>
+            
+            <div class="timeline">
+                <div class="timeline-item left-item reveal-on-scroll">
+                    <div class="timeline-badge">2008</div>
+                    <div class="timeline-card card">
+                        <h3>Under-19 World Cup Glory</h3>
+                        <p>Captained the Indian U-19 team to a World Cup victory in Malaysia. Scoring 235 runs in 6 matches, he showed early leadership qualities and unmatched determination that caught selectors' attention.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right-item reveal-on-scroll">
+                    <div class="timeline-badge">2011</div>
+                    <div class="timeline-card card">
+                        <h3>World Cup Winner</h3>
+                        <p>Played a crucial role in the 2011 ICC World Cup, including a vital 35-run partnership in the finals with Gautam Gambhir. Famously carried Sachin Tendulkar on his shoulders, stating, "He has carried the burden of the nation for 21 years; it was time we carried him."</p>
+                    </div>
+                </div>
+                <div class="timeline-item left-item reveal-on-scroll">
+                    <div class="timeline-badge">2014</div>
+                    <div class="timeline-card card">
+                        <h3>Test Captaincy Era</h3>
+                        <p>Appointed India's Test Captain following Dhoni's sudden retirement. Under his leadership, India revolutionized its pace bowling lineup, leading India to the #1 Test ranking and winning their first-ever Test series in Australia (2018-19).</p>
+                    </div>
+                </div>
+                <div class="timeline-item right-item reveal-on-scroll">
+                    <div class="timeline-badge">2016</div>
+                    <div class="timeline-card card">
+                        <h3>Peak Peak IPL Mastery</h3>
+                        <p>Scored a historic 973 runs in a single IPL season for Royal Challengers Bangalore, featuring 4 centuries—a record that remains unbroken and stands as one of the greatest batting seasons in cricket history.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left-item reveal-on-scroll">
+                    <div class="timeline-badge">2023</div>
+                    <div class="timeline-card card">
+                        <h3>50th ODI Century & ODI WC Golden Bat</h3>
+                        <p>Broke Sachin Tendulkar's record for the most ODI centuries (50) in front of the master himself at Wankhede Stadium. Named Player of the Tournament in the 2023 ODI World Cup, scoring 765 runs.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right-item reveal-on-scroll">
+                    <div class="timeline-badge">2024</div>
+                    <div class="timeline-card card">
+                        <h3>T20 World Cup Champion & Retirement</h3>
+                        <p>Won the ICC Men's T20 World Cup in Barbados. In the finals, he scored a crucial, match-winning 76 runs. He retired from T20Is on the ultimate high, having conquered the T20 format globally.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section 4: Interactive Quotes / Soundbite Wall -->
+        <section class="quotes-section">
+            <h2 class="section-title gold-gradient-text">What Legends Say</h2>
+            <div class="quote-slider card">
+                <div class="quote-container">
+                    <i class="fa-solid fa-quote-left quote-icon-start"></i>
+                    <p class="quote-text" id="quote-display">
+                        "Virat Kohli is the best batsman in the world. His appetite for runs is something I have never seen before. He is a run-machine."
+                    </p>
+                    <i class="fa-solid fa-quote-right quote-icon-end"></i>
+                    <h4 class="quote-author" id="quote-author-display">— Sachin Tendulkar</h4>
+                </div>
+                <div class="quote-controls">
+                    <button class="control-btn" id="prev-quote"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="quote-dots" id="quote-dots-container"></div>
+                    <button class="control-btn" id="next-quote"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="main-footer">
+        <p>&copy; 2026. Made with ❤️ for King Kohli. Designed with interactive gravity physics and gold-mesh gradients.</p>
+        <p class="sub-footer">Explore "The Kohli Effect" by moving your mouse across the screen to attract pressure particles.</p>
+    </footer>
+    <!-- JavaScript Script -->
+    <script src="app.js"></script>
+</body>
+</html>
